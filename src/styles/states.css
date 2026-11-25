@@ -1,0 +1,103 @@
+.error-state {
+  margin-bottom: 48px;
+  text-align: center;
+  padding: 50px 24px;
+}
+.state-icon {
+  color: var(--error);
+  background: var(--subtle);
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 20px;
+  border-radius: var(--radius-surface);
+}
+.state-icon .icon {
+  width: 27px;
+  height: 27px;
+}
+.error-state h2 {
+  font-size: 21px;
+  font-weight: 650;
+  letter-spacing: -0.5px;
+}
+.error-state p {
+  max-width: 48ch;
+  margin: 12px auto 24px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+.loading-state {
+  padding: 32px;
+  margin-bottom: 48px;
+}
+.skeleton {
+  background: var(--subtle);
+  animation: pulse 1.5s ease-in-out infinite;
+  border-radius: var(--radius-control);
+}
+.skeleton-profile {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.skeleton-avatar {
+  width: 108px;
+  height: 108px;
+  flex-shrink: 0;
+  border-radius: var(--radius-surface);
+}
+.skeleton-copy {
+  width: 60%;
+}
+.skeleton-copy .skeleton {
+  height: 16px;
+  margin: 12px 0;
+}
+.skeleton-copy .skeleton:first-child {
+  width: 55%;
+  height: 25px;
+}
+.skeleton-copy .skeleton:last-child {
+  width: 80%;
+}
+.skeleton-stats {
+  height: 85px;
+  margin: 28px 0;
+}
+.skeleton-repository {
+  height: 110px;
+}
+.loading-state > p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 24px;
+}
+.spin {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes pulse {
+  50% {
+    opacity: 0.45;
+  }
+}
+@media (max-width: 700px) {
+  .loading-state {
+    padding: 22px;
+  }
+  .skeleton-avatar {
+    width: 74px;
+    height: 74px;
+  }
+}

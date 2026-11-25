@@ -1,0 +1,239 @@
+.repository {
+  padding: 20px 0;
+}
+.repository-title {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.repository-title > .icon {
+  color: var(--muted);
+  width: 18px;
+  height: 18px;
+}
+.repository h3 {
+  font-size: 17px;
+  color: var(--accent);
+  font-weight: 650;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.badge {
+  font-size: 10px;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-small);
+  padding: 2px 6px;
+  white-space: nowrap;
+}
+.repository-open {
+  margin-left: auto;
+  color: var(--muted);
+  padding: 4px;
+}
+.repository-open .icon {
+  width: 16px;
+  height: 16px;
+}
+.repository > p {
+  margin: 11px 0 18px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+  max-width: 72ch;
+}
+.repository-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+  color: var(--muted);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.repository-meta > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.repository-meta .icon {
+  width: 14px;
+  height: 14px;
+}
+.language-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+.updated {
+  margin-left: auto;
+}
+.repository-tools {
+  display: flex;
+  gap: 12px;
+}
+.filter-input {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  flex: 1;
+  min-width: 0;
+  color: var(--muted);
+}
+.filter-input .icon {
+  width: 16px;
+  height: 16px;
+}
+.filter-input input {
+  width: 100%;
+  background: none;
+  border: 0;
+  font-size: 12px;
+  outline: none;
+}
+.filter-input:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+select {
+  padding: 10px;
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 12px;
+  max-width: 100%;
+}
+.results-count {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 14px;
+}
+.repository-list .repository + .repository {
+  border-top: 1px solid var(--border);
+}
+.load-more {
+  display: flex;
+  margin: 16px auto 0;
+}
+.activity-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.activity-list li {
+  display: flex;
+  gap: 14px;
+  padding: 18px 0;
+  align-items: center;
+}
+.activity-list li + li {
+  border-top: 1px solid var(--border);
+}
+.activity-mark {
+  padding: 10px;
+  background: var(--subtle);
+  border-radius: var(--radius-control);
+  color: var(--muted);
+}
+.activity-mark .icon {
+  width: 17px;
+  height: 17px;
+}
+.activity-list li > div:nth-child(2) {
+  min-width: 0;
+}
+.activity-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  color: var(--accent);
+  font-weight: 550;
+  overflow-wrap: anywhere;
+}
+.activity-list a .icon {
+  width: 13px;
+  height: 13px;
+}
+.activity-list p {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+.activity-list time {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 11px;
+  white-space: nowrap;
+}
+.repository-error {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: var(--radius-control);
+  background: var(--subtle);
+}
+.repository-error p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--error);
+  margin-bottom: 12px;
+}
+.repository-error p .icon {
+  margin-right: 8px;
+  width: 16px;
+  height: 16px;
+}
+.repository-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 35px 10px;
+  color: var(--muted);
+  font-size: 13px;
+}
+@media (max-width: 700px) {
+  .repository h3 {
+    font-size: 15px;
+  }
+  .repository-title {
+    gap: 7px;
+  }
+  .repository > p {
+    font-size: 12px;
+  }
+  .repository-meta {
+    gap: 12px;
+    font-size: 10px;
+  }
+  .updated {
+    width: 100%;
+    margin: 0;
+  }
+  .repository-tools {
+    flex-wrap: wrap;
+  }
+  .filter-input {
+    flex-basis: 100%;
+  }
+  .filter-input input {
+    font-size: 16px;
+  }
+  .activity-list li {
+    gap: 9px;
+    flex-wrap: wrap;
+  }
+  .activity-list time {
+    font-size: 10px;
+  }
+  .activity-list a {
+    font-size: 12px;
+  }
+  .activity-mark {
+    padding: 8px;
+  }
+}
