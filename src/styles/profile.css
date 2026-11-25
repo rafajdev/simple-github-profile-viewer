@@ -1,0 +1,231 @@
+.profile-surface {
+  padding: 30px;
+  margin: 0 0 48px;
+  animation: arrive 0.35s ease-out;
+}
+.profile-top {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.avatar {
+  width: 108px;
+  height: 108px;
+  object-fit: cover;
+  border-radius: var(--radius-surface);
+  background: var(--subtle);
+}
+.profile-identity {
+  flex: 1;
+  min-width: 0;
+}
+.profile-identity h2 {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+  overflow-wrap: anywhere;
+}
+.username {
+  display: inline-block;
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 5px;
+}
+.bio {
+  font-size: 14px;
+  line-height: 1.65;
+  margin-top: 10px;
+  overflow-wrap: anywhere;
+}
+.github-profile-link {
+  align-self: flex-start;
+}
+.profile-details {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 23px;
+  color: var(--muted);
+  margin-top: 23px;
+  font-size: 12px;
+}
+.profile-details > span,
+.profile-details > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.profile-details > a {
+  color: var(--accent);
+}
+.profile-details .icon {
+  width: 15px;
+  height: 15px;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 27px 0 22px;
+  background: var(--subtle);
+  padding: 20px 0;
+  border-radius: var(--radius-control);
+}
+.stats > div {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  justify-content: center;
+  column-gap: 11px;
+  padding: 0 12px;
+}
+.stats > div + div {
+  border-left: 1px solid var(--border);
+}
+.stats .icon {
+  grid-row: span 2;
+  color: var(--muted);
+}
+.stats dt {
+  grid-column: 2;
+  grid-row: 2;
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 3px;
+}
+.stats dd {
+  grid-column: 2;
+  grid-row: 1;
+  font-size: 22px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  margin: 0;
+}
+.tabs {
+  display: flex;
+  gap: 24px;
+  border-bottom: 1px solid var(--border);
+}
+.tabs > button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 3px;
+  font-size: 13px;
+  font-weight: 550;
+  color: var(--muted);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+.tabs > button[aria-selected='true'] {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.tabs > button:hover {
+  color: var(--accent);
+}
+.tabs .icon {
+  width: 17px;
+  height: 17px;
+}
+.tab-count {
+  background: var(--subtle);
+  border-radius: var(--radius-small);
+  padding: 2px 6px;
+  font-size: 10px;
+  color: var(--muted);
+}
+.tab-panel {
+  padding-top: 25px;
+}
+@keyframes arrive {
+  from {
+    clip-path: inset(0 0 12% 0);
+    opacity: 0.65;
+  }
+  to {
+    clip-path: inset(0);
+    opacity: 1;
+  }
+}
+@media (max-width: 700px) {
+  .profile-surface {
+    padding: 22px 18px;
+    margin-bottom: 32px;
+  }
+  .profile-top {
+    gap: 15px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+  .avatar {
+    width: 74px;
+    height: 74px;
+    border-radius: var(--radius-surface);
+  }
+  .profile-identity {
+    flex-basis: calc(100% - 89px);
+  }
+  .profile-identity h2 {
+    font-size: 22px;
+  }
+  .username {
+    font-size: 12px;
+  }
+  .bio {
+    font-size: 12px;
+    margin-top: 8px;
+  }
+  .github-profile-link {
+    width: 100%;
+    margin-top: 5px;
+  }
+  .profile-details {
+    margin-top: 20px;
+    gap: 12px;
+    font-size: 11px;
+  }
+  .stats {
+    margin: 22px 0 14px;
+    padding: 17px 0;
+  }
+  .stats > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 0 5px;
+  }
+  .stats dd {
+    order: 1;
+    font-size: 20px;
+  }
+  .stats dt {
+    order: 2;
+    font-size: 9px;
+    margin: 0;
+  }
+  .stats .icon {
+    width: 17px;
+    height: 17px;
+  }
+  .tabs {
+    justify-content: space-between;
+    gap: 5px;
+  }
+  .tabs > button {
+    font-size: 11px;
+    gap: 5px;
+    padding: 15px 0;
+  }
+  .tabs .icon {
+    width: 15px;
+    height: 15px;
+  }
+  .tab-count {
+    display: none;
+  }
+  .tab-panel {
+    padding-top: 20px;
+  }
+}
