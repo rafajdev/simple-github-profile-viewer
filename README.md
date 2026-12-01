@@ -4,6 +4,8 @@ A small app for looking up public GitHub profiles. Enter a username to see profi
 
 Built with React, TypeScript, Vite, and Tailwind CSS. The interface is in Brazilian Portuguese.
 
+[Open the live app](https://rafajdev.github.io/simple-github-profile-viewer/).
+
 ## Features
 
 - View profile details, follower counts, and public repositories.
