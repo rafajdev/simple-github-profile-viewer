@@ -5,6 +5,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/simple-github-profile-viewer/',
   plugins: [
     react(),
     babel({ presets: [reactCompilerPreset()] }),
